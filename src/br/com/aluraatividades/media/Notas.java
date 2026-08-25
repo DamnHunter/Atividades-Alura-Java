@@ -35,13 +35,17 @@ public class Notas {
     }
 
     public float boletim(){
+        double medias = media(nota);
         System.out.println("Nome do aluno: " + nomeAluno);
         for (int i = 0; i < nota.size(); i++) {
             System.out.println("nota" + (i+1) + ": " + nota.get(i));
         }
-        System.out.println("Média final igual a: " + media(getNota()));
-        if( media(getNota()) < 6){
+        System.out.println("Média final igual a: " + medias);
+
+        if( medias < 6){
             System.out.println("Infelizmente fora reprovado!");
+        } else {
+            System.out.println("Parábens, você passou!");
         }
 
         return 0;
