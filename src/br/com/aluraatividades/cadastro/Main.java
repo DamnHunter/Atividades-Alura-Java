@@ -6,6 +6,8 @@ public class Main {
         julia.setNome("Julia");
         julia.setCargo("Pessoa Desenvolvedora Júnior");
         julia.setNivelAcesso(1);
+        julia.atualizarFicha("Dev de Jogos", 2);
+
     }
 
 
